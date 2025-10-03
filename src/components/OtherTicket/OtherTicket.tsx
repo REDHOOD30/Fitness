@@ -1,4 +1,4 @@
-import React, {useEffect, useState} from 'react';
+import React from 'react';
 import {Ticket} from "@/redux/types";
 import {useGetTicketQuery} from "@/redux/api";
 
