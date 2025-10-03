@@ -7,6 +7,8 @@ module.exports = {
         extend: {
             fontFamily: {
                 gilroy: ["Gilroy", "sans-serif"],
+                raleway: ["Raleway", "sans-serif"],
+                montserrat: ["Montserrat", "sans-serif"],
             },
         },
     },

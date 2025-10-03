@@ -16,69 +16,66 @@
   font-style: normal;
 }
 
-@theme {
-  --font-raleway: "Raleway", sans-serif;
-  --font-montserrat: "Montserrat", sans-serif;
-}
+@layer utilities {
+  .text-20s {
+    font-size: 20px;
+    line-height: 1.3;
+  }
 
-@utility text-24s{
-  font-size: 24px;
-  line-height: 130%;
-}
+  .text-14s{
+    font-size: 14px;
+    line-height: 120%;
+  }
 
-@utility text-24s1{
-  font-size: 24px;
-  line-height: 120%;
-}
+  .text-28s{
+    font-size: 28px;
+    line-height: 120%;
+  }
 
-@utility text-40s{
-  font-size: 40px;
-  line-height: 110%;
-}
+  .text-49s{
+    font-size: 49px;
+    line-height: 100%;
+  }
 
-@utility text-22s{
-  font-size: 22px;
-  line-height: 130%;
-}
+  .text-16s{
+    font-size: 16px;
+    line-height: 130%;
+  }
 
-@utility text-26s{
-  font-size: 26px;
-  line-height: 120%;
-}
+  .text-16s1{
+    font-size: 16px;
+    line-height: 110%;
+  }
 
-@utility text-50s{
-  font-size: 50px;
-  line-height: 100%;
-}
+  .text-50s{
+    font-size: 50px;
+    line-height: 100%;
+  }
 
-@utility text-16s{
-  font-size: 16px;
-  line-height: 130%;
-}
+  .text-26s{
+    font-size: 26px;
+    line-height: 120%;
+  }
 
-@utility text-16s1{
-  font-size: 16px;
-  line-height: 110%;
-}
+  .text-22s{
+    font-size: 22px;
+    line-height: 130%;
+  }
 
-@utility text-20s{
-  font-size: 20px;
-  line-height: 130%;
-}
+  .text-40s{
+    font-size: 40px;
+    line-height: 110%;
+  }
 
-@utility text-14s{
-  font-size: 14px;
-  line-height: 120%;
-}
+  .text-24s{
+    font-size: 24px;
+    line-height: 130%;
+  }
 
-@utility text-28s{
-  font-size: 28px;
-  line-height: 120%;
-}
-
-@utility text-49s{
-  font-size: 49px;
-  line-height: 100%;
+  .text-24s1{
+    font-size: 24px;
+    line-height: 120%;
+  }
 }
 
 body {
