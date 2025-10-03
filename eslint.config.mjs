@@ -20,6 +20,15 @@ const eslintConfig = [
       "next-env.d.ts",
     ],
   },
+  {
+    plugins: {
+      tailwindcss: require("eslint-plugin-tailwindcss"),
+    },
+    rules: {
+      // включаем набор правил Tailwind
+      ...require("eslint-plugin-tailwindcss").configs.recommended.rules,
+    },
+  },
 ];
 
 export default eslintConfig;
