@@ -1,6 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 @font-face {
   font-family: "Gilroy";
@@ -16,67 +19,120 @@
   font-style: normal;
 }
 
-@layer utilities {
-  .text-20s {
+@utility text-20s {
     font-size: 20px;
-    line-height: 1.3;
+    line-height: 130%;
   }
 
-  .text-14s{
+@utility text-14s {
     font-size: 14px;
     line-height: 120%;
   }
 
-  .text-28s{
+@utility text-14s1 {
+    font-size: 14px;
+    line-height: 130%;
+  }
+
+@utility text-28s {
     font-size: 28px;
     line-height: 120%;
   }
 
-  .text-49s{
+@utility text-49s {
     font-size: 49px;
     line-height: 100%;
   }
 
-  .text-16s{
+@utility text-16s {
     font-size: 16px;
     line-height: 130%;
   }
 
-  .text-16s1{
+@utility text-16s1 {
     font-size: 16px;
     line-height: 110%;
   }
 
-  .text-50s{
+@utility text-16s2 {
+    font-size: 16px;
+    line-height: 120%;
+  }
+
+@utility text-50s {
     font-size: 50px;
     line-height: 100%;
   }
 
-  .text-26s{
+@utility text-34s {
+    font-size: 34px;
+    line-height: 100%;
+  }
+
+@utility text-31s {
+    font-size: 31px;
+    line-height: 100%;
+  }
+
+@utility text-26s {
     font-size: 26px;
     line-height: 120%;
   }
 
-  .text-22s{
+@utility text-22s {
     font-size: 22px;
     line-height: 130%;
   }
 
-  .text-40s{
+@utility text-40s {
     font-size: 40px;
     line-height: 110%;
   }
 
-  .text-24s{
+@utility text-24s {
     font-size: 24px;
     line-height: 130%;
   }
 
-  .text-24s1{
+@utility text-24s1 {
     font-size: 24px;
     line-height: 120%;
   }
-}
+
+@utility text-24s3 {
+    font-size: 24px;
+    line-height: 110%;
+  }
+
+@utility text-18s {
+    font-size: 18px;
+    line-height: 130%;
+  }
+
+@utility text-12s {
+    font-size: 12px;
+    line-height: 130%;
+  }
+
+@utility text-12s1 {
+    font-size: 12px;
+    line-height: 120%;
+  }
+
+@utility text-18s1 {
+    font-size: 18px;
+    line-height: 120%;
+  }
+
+@utility text-32s {
+    font-size: 32px;
+    line-height: 110%;
+  }
+
+@utility text-10 {
+    font-size: 10px;
+    line-height: 120%;
+  }
 
 body {
   background: #232829;

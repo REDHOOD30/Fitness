@@ -17,43 +17,43 @@ const BestTicket: React.FC<BestTicketProps> = ({ showDiscount }) => {
     };
 
     return (
-        <>
+        <main className="px-[16px] sm:px-0">
             {bestTicket && (
-                <div className="flex bg-[#313637] w-[748px] h-[198px] rounded-[34px] border-[#FDB056] border-[2px]">
-                        <div className={`flex bg-[#FD5656] w-[66px] h-[39px] rounded-b-[8px] pt-[5px] pl-[8px] ml-[50px] ${showDiscount ? "" : "invisible"}`}>
-                            <span className="flex justify-center font-gilroy font-medium h-[29px] w-[50px] text-white text-22s">
-                                    -{getPercent(bestTicket.price, bestTicket.full_price)}%
-                            </span>
+                <section className="flex flex-col relative sm:static sm:flex-row bg-[#313637] w-full max-w-[748px] rounded-[34px] h-[131px] border-[2px] border-[#FDB056] sm:p-0 sm:h-[198px]">
+                    <div className="pl-[233px] sm:pl-0">
+                        <div className={`flex bg-[#FD5656] w-[50px] sm:w-[66px] h-[30px] sm:h-[39px] rounded-b-[8px] py-[3px] px-[6px] sm:py-[5px] sm:px-[8px] sm:ml-[50px] transform transition-all duration-500 ease-in-out origin-top ${showDiscount ? "scale-y-100 opacity-100" : "scale-y-0 opacity-0"}`}>
+                            <p className="flex justify-center items-center font-gilroy font-medium text-white text-[16px] sm:text-22s">
+                                -{getPercent(bestTicket.price, bestTicket.full_price)}%
+                            </p>
                         </div>
-                    <div className="flex w-[546px] h-[126px] mt-[34px] ml-[6px]">
-                        <div className="flex flex-col items-center justify-center w-[178px] h-[126px] gap-4">
-                            <span className="flex justify-center items-center w-[128px] h-[31px] font-montserrat font-medium text-white text-26s">{bestTicket.period}</span>
-                            <div className="w-[178px] h-[79px]">
-                                 <span className={`flex justify-center items-center w-[178px] h-[50px] font-montserrat font-semibold text-[#FDB056] ${showDiscount ? "text-50s" : "text-49s"}`}>
+                    </div>
+                    <div className="flex pl-[30px] sm:pt-[30px] sm:pb-[34px] sm:pl-[6px] sm:flex-row ">
+                        <div className="flex flex-col w-full max-w-[178px] gap-4 ">
+                            <h3 className="flex font-montserrat font-medium text-white text-18s1 sm:text-26s sm:justify-center">{bestTicket.period}</h3>
+                            <div className="flex flex-col sm:items-start">
+                                <p className={`flex justify-center items-center font-montserrat font-semibold text-[#FDB056] ${showDiscount ? "text-34s sm:text-50s" : "text-31s sm:text-49s"}`}>
                                     {showDiscount ? bestTicket.price : bestTicket.full_price} ₽
-                                 </span>
+                                 </p>
                                 {showDiscount && (
-                                    <span className="w-[100px] h-[50px] font-montserrat font-normal text-24s1 ml-[78px] text-[#919191] line-through">
+                                    <p className="font-montserrat font-normal text-[#919191] text-16s2 sm:text-24s1 line-through text-right sm:ml-[78px]">
                                         {bestTicket.full_price} ₽
-                                    </span>
+                                    </p>
                                 )}
                             </div>
                         </div>
-                        <div className="w-[382px] h-[62px] mt-[32px] ml-[40px]">
-                            <span className="py-2.5 w-[328px] h-[42px] font-montserrat font-normal text-16s text-white">
+                        <div className="pl-[50px] sm:pl-[0px] sm:ml-[40px] sm:mt-[32px] sm:mb-[32px] sm:max-w-[328px] sm:flex sm:items-center sm:justify-center sm:h-[62px]">
+                            <p className="font-montserrat font-normal text-14s1 sm:text-16s text-white text-left sm:h-[42px] ">
                                 {bestTicket.text}
-                            </span>
+                            </p>
                         </div>
                     </div>
-                    <span className="w-[46px] h-[29px] text-22s text-[#FDB056] ml-[14px] mt-[10px]">
-                        хит!
-                    </span>
-                </div>
+                    <aside className="absolute sm:static pl-[295px] sm:pl-[14px] sm:pt-[10px] sm:pr-[20px]">
+                        <p className="text-center sm:text-left text-[#FDB056] text-[16px] sm:text-22s">хит!</p>
+                    </aside>
+                </section>
             )}
-        </>
+        </main>
     );
 };
 
 export default BestTicket;
-
-// className={`w-[46px] h-[29px] text-22s text-[#FDB056] ml-[14px] mt-[10px] ${showDiscount ? "" : "invisible"}`}
